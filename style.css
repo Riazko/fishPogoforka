@@ -1,0 +1,21 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 850px;
+  min-height: 100vh;
+  margin: 0;
+  color: #000;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 18px;
+  background-image: url(https://code.s3.yandex.net/web-code/images/dotted-l.svg);
+}
+
+h1 {
+  max-width: 350px;
+  font-weight: 800;
+  font-size: 45px;
+  line-height: 1.1;
+  text-align: center;
+  text-transform: uppercase;
+}
